@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Saksham 💗</title>
+  <style>
+    :root {
+      --bg: #fff0f6;
+      --accent: #ff8fb1;
+      --muted: #ffb6c1;
+      --text: #3d3d3d;
+    }
+    body {
+      background: var(--bg);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: var(--text);
+      text-align: center;
+    }
+    header {
+      padding: 30px 10px;
+      background: var(--accent);
+      color: white;
+      font-size: 1.8rem;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+    }
+    .message {
+      padding: 20px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    .playlist button {
+      background: var(--accent);
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      margin: 8px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform .2s ease;
+    }
+    .playlist button:hover {
+      transform: scale(1.05);
+      background: var(--muted);
+    }
+    #playerBox {
+      margin: 20px auto;
+      max-width: 500px;
+      display: none;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    }
+    .photos {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .photos img {
+      width: 80%;
+      max-width: 350px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    HAPPIEST BOYFRIEND'S DAYYY KRISHUU MINEEE BABYYYY 😭💟
+  </header>
+
+  <div class="message">
+    I LOVE YOU SOOOOOOOOOO MUCHHHHHH BABYYYYYYYYYYY 😭❤️❤️<br>
+    YOU'RE MINE BOYFRIEND MINE SOULMATE MINE EVERYTHING I JUST WANT TO BE WITH YOUUU FOREVER AND EVERRRR MERII JAAN IM SOOO IN LOVE WITH YOU 😭❤️<br>
+    YOU'RE THE BESTTT BOYFRIEND IN THE WHOLE WORLD MINEEEE BHONDUUUUJ MWAHHHHHHH 🥰🥰🥰🥰🥰🥰❤️
+  </div>
+
+  <!-- MUSIC -->
+  <div>
+    <strong style="color:var(--muted)">Tap a song:</strong>
+    <div class="playlist" style="margin-top:8px">
+      <button class="song-btn" data-video="https://www.youtube.com/embed/EcV3dbZlG94?autoplay=1">Tere Hawaale</button>
+      <button class="song-btn" data-video="https://www.youtube.com/embed/YZL90AdYJNE?autoplay=1">Sapna Jahan</button>
+      <button class="song-btn" data-video="https://www.youtube.com/embed/e1mOmdykmwI?autoplay=1">They Call This Love</button>
+      <button class="song-btn" data-video="https://www.youtube.com/embed/qN4ooNx77u0?autoplay=1">I Wanna Be Yours</button>
+    </div>
+  </div>
+
+  <div id="playerBox">
+    <iframe id="ytplayer" width="100%" height="240" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+
+  <!-- PHOTOS -->
+  <div class="photos">
+    <!-- hello kitty/spiderman -->
+    <img src="https://i.ibb.co/HpBpK6Vt/spiderman-hello-kitty.jpg" alt="Hello Kitty / Spiderman cute">
+    <!-- Saksham photo 1 -->
+    <img src="https://i.ibb.co/NnKJxFJN/saksham1.jpg" alt="Saksham Photo 1">
+    <!-- Saksham photo 2 -->
+    <img src="https://i.ibb.co/xVtWdLL/saksham2.jpg" alt="Saksham Photo 2">
+  </div>
+
+  <script>
+    // YouTube embed player inside page
+    const playerBox = document.getElementById('playerBox');
+    const ytplayer = document.getElementById('ytplayer');
+    document.querySelectorAll('.song-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ytplayer.src = btn.dataset.video;
+        playerBox.style.display = 'block';
+        playerBox.scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
